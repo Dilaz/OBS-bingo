@@ -34,7 +34,7 @@ spec:
     spec:
       containers:
       - name: obs-bingo
-        image: ghcr.io/dilaz/obs-bingo:f0f5c83eae55b3afcb69a23ee5d4d5f1f76617cb
+        image: ghcr.io/dilaz/obs-bingo:7c90723ff39ff0ba9c90df045edc0c4f587462c9
         imagePullPolicy: IfNotPresent
       imagePullSecrets:
       - name: github-container-registry
